@@ -1185689,5 +1185689,836 @@
         "summary": "오는 25일과 31일 크리스마스 산타 이벤트"
       }
     ]
+  },
+  {
+    "date": "2026년 12월 22일 화요일",
+    "articles": [
+      {
+        "title": "김정은 \"핵태세 강화 결정적 추가조치…현상변경 용납 안해\"(종합)",
+        "time": "2026-12-22T08:07:00",
+        "img": "https://img9.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201250004200_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222022500504",
+        "summary": "전원회의서 대남·대미 입장 공개 없이 \"대외정책 변화 없어…핵무력 강화 견지\""
+      },
+      {
+        "title": "北 최고인민회의 상임위원장에 주창일…군 총정치국장 정경택",
+        "time": "2026-12-22T07:57:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222021500504_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222021500504",
+        "summary": "전원회의서 당정군 지도부 인사조치…박정천, 당 정치국 상무위원 복귀"
+      },
+      {
+        "title": "위험직무 순직 공무원 유족연금, 기준소득 최대 67%로 올린다",
+        "time": "2026-12-22T10:37:00",
+        "img": "https://img8.yna.co.kr/photo/cms/2026/08/27/69/PCM20260827000069990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222070100001",
+        "summary": "공무원 재해보상법 개정안 국무회의 의결…\"민간 산재보험 수준\""
+      },
+      {
+        "title": "김민석, 曺탄핵철회에 선 그으며 \"학생들과 어떤 주제든 대화\"(종합)",
+        "time": "2026-12-22T10:36:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222045151001",
+        "summary": "공동행동 총궐기 하루 앞두고 대화 제안…\"원하는 방식으로 소통\""
+      },
+      {
+        "title": "[속보] 李대통령 \"'왜 부당요구 당했나' 공격은 국익 부합하지 않아\"",
+        "time": "2026-12-22T10:34:00",
+        "img": "https://img4.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122206830001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222072100001",
+        "summary": ""
+      },
+      {
+        "title": "법학교수회도 '曺탄핵소추' 규탄…\"대학생 용기, 기성세대 일깨워\"",
+        "time": "2026-12-22T10:33:00",
+        "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024440001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222070200004",
+        "summary": "\"정파 결속도구 삼아선 안 돼\"…헌재에 신속·공정한 결정 촉구"
+      },
+      {
+        "title": "[속보] 李대통령 \"외교엔 긴장 있기 마련…갈등 자체 문제삼으면 안돼\"",
+        "time": "2026-12-22T10:31:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122206850001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222071100001",
+        "summary": ""
+      },
+      {
+        "title": "육군 36사단 장병들, 공모전 상금·모발 기부로 연말 나눔 실천",
+        "time": "2026-12-22T10:19:00",
+        "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222062800062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222062800062",
+        "summary": "쌀 200㎏·라면 30상자 전달…소아암 환아에 두 번째 모발 기증"
+      },
+      {
+        "title": "靑 \"핵잠, 내년 초 실무진 협의…결론 향해 속도감 있게 전개\"",
+        "time": "2026-12-22T10:16:00",
+        "img": "https://img9.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110413530001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222060000001",
+        "summary": "성기홍 소통수석 \"전작권·원자력, JFS 합의사항 속도감 있게 이행 노력\""
+      },
+      {
+        "title": "국힘, 한준호 지역구 사무실 앞 몰려가 \"부끄럽다…사퇴하라\"",
+        "time": "2026-12-22T10:02:00",
+        "img": "https://img6.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202250001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222048500001",
+        "summary": "\"韓거짓말 현장\"…40개 의혹 담은 대국민보고서 들고 장외 여론전"
+      },
+      {
+        "title": "김민석, '曺탄핵 규탄집회' 대학 총학에 \"진지하게 대화하겠다\"",
+        "time": "2026-12-22T09:58:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222045100001",
+        "summary": "공동행동 총궐기 하루 앞두고 \"어떤 주제든 제약 없이 논의\""
+      },
+      {
+        "title": "국민의힘 수원 당협·시의원들, 조희대 대법원장 탄핵소추 규탄",
+        "time": "2026-12-22T09:29:00",
+        "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222046000061_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222046000061",
+        "summary": ""
+      },
+      {
+        "title": "인천대도 '曺탄핵 반대' 학생총회 소집 절차 시작",
+        "time": "2026-12-22T10:26:00",
+        "img": "https://img9.yna.co.kr/photo/cms/2024/01/10/38/PCM20240110000038065_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222067900065",
+        "summary": ""
+      },
+      {
+        "title": "HD현대중공업, 최신예 이지스구축함 다산정약용함 인도",
+        "time": "2026-12-22T09:20:00",
+        "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122204810001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222038700003",
+        "summary": "8천200t급 정조대왕급 2번함"
+      },
+      {
+        "title": "[속보] 김민석, 대학총학 공동행동에 \"학생들 원하는 방식으로 소통\"",
+        "time": "2026-12-22T09:17:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222043800001",
+        "summary": ""
+      },
+      {
+        "title": "인하대 '曺탄핵 규탄' 학생 총투표 연서명…\"조만간 요건 충족\"",
+        "time": "2026-12-22T09:13:00",
+        "img": "https://img9.yna.co.kr/photo/cms/2022/09/03/30/PCM20220903000030065_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222038600065",
+        "summary": ""
+      },
+      {
+        "title": "윤준병 \"與는 비판하면서 曺 비판은 안하는 대학생 이해안돼\"",
+        "time": "2026-12-22T08:59:00",
+        "img": "https://img9.yna.co.kr/photo/yna/YH/2026/08/15/PYH2026081505520001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222027600001",
+        "summary": ""
+      },
+      {
+        "title": "靑 '美, 공정위원장 교체 요구' 보도에 \"사실 아냐\"",
+        "time": "2026-12-22T08:57:00",
+        "img": "https://img2.yna.co.kr/photo/cms/2026/02/02/10/PCM20260202000210990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222027100001",
+        "summary": "\"한미 양국, 정상회담 관련 미국 측과 긴밀히 소통\""
+      },
+      {
+        "title": "정점식, 한준호 사무실 앞서 \"탄핵도 불통정권도 기각시켜야\"",
+        "time": "2026-12-22T09:26:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202270001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222038500001",
+        "summary": "韓지역구 찾아 \"이 정권은 거짓말로 국민 속이는 한준호 정권\""
+      },
+      {
+        "title": "김민석 '성장통' 발언 비판에 \"새로 경험하는 문제란 의미\" 해명",
+        "time": "2026-12-22T08:12:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203570001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222024000001",
+        "summary": "대학가 탄핵 규탄에 \"소통해 방법 찾을 것…국회 행진보다 직접·효율적 방법 전해\""
+      },
+      {
+        "title": "엔테로바이옴, 익산에 160억 들여 생균치료제 공장 건립",
+        "time": "2026-12-22T10:29:00",
+        "img": "https://img8.yna.co.kr/photo/cms/2024/09/25/38/PCM20240925000238017_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222068900055",
+        "summary": ""
+      },
+      {
+        "title": "전북교육청, 장거리 출퇴근 공무원 주거 부담 줄인다",
+        "time": "2026-12-22T10:26:00",
+        "img": "https://img8.yna.co.kr/photo/yna/YH/2023/12/01/PYH2023120103320005400_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222068100055",
+        "summary": "1인당 최대 5천만원 저리로…3년 이내 저경력 우선 지원"
+      },
+      {
+        "title": "송파미성아파트 768세대로 재건축…신당10구역 1천388세대 공급도",
+        "time": "2026-12-22T10:00:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221144100004_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221144100004",
+        "summary": "서울시 정비사업 통합심의위…'20년 표류' 안암1구역 430세대 공급 추진"
+      },
+      {
+        "title": "하나금융, 금융 특화 AI 통합 플랫폼 개발…하나은행부터 적용",
+        "time": "2026-12-22T09:48:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222054200002_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222054200002",
+        "summary": ""
+      },
+      {
+        "title": "부산항만공사, 건설공사 현장에 지역업체 참여 기회 확대",
+        "time": "2026-12-22T10:18:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222063000051_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222063000051",
+        "summary": "265억원 이하 공사 최소지분율 49% 이상으로 상향"
+      },
+      {
+        "title": "전남광주시, 내년 장애인 일자리 4천857명으로 확대",
+        "time": "2026-12-22T09:28:00",
+        "img": "https://img6.yna.co.kr/photo/cms/2026/07/15/60/PCM20260715000060990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222046900054",
+        "summary": ""
+      },
+      {
+        "title": "광주 도심융합특구, 군공항이전 고도제한 해제 '고밀도 개발'",
+        "time": "2026-12-22T09:23:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222042900054_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222042900054",
+        "summary": "반도체 국가산단 배후 혁신·정주 공간 조성"
+      },
+      {
+        "title": "식품으로 비염예방?…식약처, 부당광고·불법유통 334건 적발",
+        "time": "2026-12-22T08:56:00",
+        "img": "https://img4.yna.co.kr/photo/cms/2023/10/17/84/PCM20231017000084990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222026600017",
+        "summary": "\"식품을 약처럼 광고…반입불가 성분 포함 식품도 팔아\""
+      },
+      {
+        "title": "강원 등 4개 특별자치시도 \"국세·지방세 7대 3으로\"…공동 건의",
+        "time": "2026-12-22T08:00:00",
+        "img": "https://img7.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120406820001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221149100062",
+        "summary": "강릉서 정기회의·발전포럼…지역투자공사 설립 등 4대 과제 채택 예정"
+      },
+      {
+        "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+        "time": "2026-12-22T07:30:00",
+        "img": "https://img2.yna.co.kr/photo/cms/2026/12/22/05/PCM20261222000005990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222015800011",
+        "summary": "■ 중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세"
+      },
+      {
+        "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
+        "time": "2026-12-22T06:59:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222014500004_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222014500004",
+        "summary": ""
+      },
+      {
+        "title": "[게시판] 코트라·의약품수출입협회, 해외시장 분석보고서 발간",
+        "time": "2026-12-22T06:00:00",
+        "img": "https://img4.yna.co.kr/photo/cms/2026/04/30/26/PCM20260430000126003_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221142800003",
+        "summary": ""
+      },
+      {
+        "title": "\"AI 혁신에 발맞춰 안전장치 강화\"…정부, 'AI 안전주간' 개최",
+        "time": "2026-12-22T10:36:00",
+        "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222070300017_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222070300017",
+        "summary": "과기정통부, 국가 AI 안전 정책 수립·인프라 확충 추진"
+      },
+      {
+        "title": "동해시 10대 뉴스 1위 'AIDC 유치·착공'…시민이 직접 선정",
+        "time": "2026-12-22T10:32:00",
+        "img": "https://img7.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802420001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222066200062",
+        "summary": "도째비골스카이밸리·묵호항 어촌뉴딜 등 묵호권 뉴스 상위권 다수"
+      },
+      {
+        "title": "울산 탑마트 3곳, 울주군 취약계층에 '사랑의 백미' 기탁",
+        "time": "2026-12-22T10:34:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222062200057_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222062200057",
+        "summary": ""
+      },
+      {
+        "title": "[부고] 이은주(KD운송그룹 교육홍보부 과장)씨 조모상",
+        "time": "2026-12-22T10:18:00",
+        "img": "",
+        "url": "https://www.yna.co.kr/view/AKR20261222065700505",
+        "summary": ""
+      },
+      {
+        "title": "울주군, 햇빛소득마을 우수지자체…태양광으로 마을 수익 창출",
+        "time": "2026-12-22T10:16:00",
+        "img": "https://img4.yna.co.kr/photo/cms/2025/04/23/07/PCM20250423000007990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222061300057",
+        "summary": ""
+      },
+      {
+        "title": "반복되는 여객선 결항에 울릉군민 거리로…서울·포항서도 집회",
+        "time": "2026-12-22T10:08:00",
+        "img": "https://img3.yna.co.kr/photo/cms/2022/12/20/19/PCM20221220000119990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222059600053",
+        "summary": "\"평범한 일상을 보장해달라\"…여객선 공영제 도입 촉구"
+      },
+      {
+        "title": "퓨리움, 이집트 소아암병원서 AI 에어샤워 실증…중동 진출 추진",
+        "time": "2026-12-22T10:00:00",
+        "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222051400030_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222051400030",
+        "summary": "조달청 혁신제품 해외실증 사업…수술실·조혈모세포이식 병동 입구에 설치"
+      },
+      {
+        "title": "카카오게임즈, 美디볼버와 '갓 세이브 버밍엄' 퍼블리싱 협력(종합)",
+        "time": "2026-12-22T09:28:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222017551017_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222017551017",
+        "summary": "얼리액세스 3개월 앞두고 배급사 변경…\"오션드라이브와 협업 지속\""
+      },
+      {
+        "title": "원주시, 의료 인공지능 특화 교육…초중고생·교사 무료 참여",
+        "time": "2026-12-22T09:25:00",
+        "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222041300062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222041300062",
+        "summary": "연세대 미래캠퍼스서 이론·실습 교육…내년 1월 8일까지 신청"
+      },
+      {
+        "title": "G마켓, 임직원 대상 AI 콘퍼런스…\"AI는 함께 일하는 동료\"",
+        "time": "2026-12-22T09:13:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222029900030_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222029900030",
+        "summary": "업무 혁신 사례·인사이트 공유…내년 1분기 사내 해커톤"
+      },
+      {
+        "title": "국산 AI칩 탑재한 로봇, 화재 진압하고 해양쓰레기도 수거",
+        "time": "2026-12-22T09:00:00",
+        "img": "https://img6.yna.co.kr/photo/cms/2026/04/03/63/PCM20260403000063990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221152300017",
+        "summary": "과기부, AX 실증사업 성과공유회…양계·제조·돌봄 등 피지컬AI 사례 조명"
+      },
+      {
+        "title": "제주항 입항하던 어선서 60대 선장 실종…해경 수색",
+        "time": "2026-12-22T08:58:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222035500056_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222035500056",
+        "summary": ""
+      },
+      {
+        "title": "중진공, 새해 첫 달 전국 6개 연수원 국민에 개방",
+        "time": "2026-12-22T08:40:00",
+        "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222026500030_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222026500030",
+        "summary": "강의실·강당·운동장·기숙사 등 모든 시설 이용 가능"
+      },
+      {
+        "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증",
+        "time": "2026-12-22T08:25:00",
+        "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222027400003_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222027400003",
+        "summary": ""
+      },
+      {
+        "title": "부산 시내버스 내년 1월 1일부터 '현금없는 버스' 전면 시행",
+        "time": "2026-12-22T08:08:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222019300051_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222019300051",
+        "summary": "146개 노선 2천511대 적용…교통카드 없어도 대체 수단 요금 납부"
+      },
+      {
+        "title": "관악구 'AI 대리전화 응대기준' 마련…\"AI로 확인시 통화종료\"",
+        "time": "2026-12-22T07:38:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222019200004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222019200004",
+        "summary": ""
+      },
+      {
+        "title": "서울시, 잔류농약 검사 475→500종 확대…먹거리 안전망 강화",
+        "time": "2026-12-22T06:00:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221149300004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221149300004",
+        "summary": ""
+      },
+      {
+        "title": "감염병 위기시 200일 내 국산 백신·치료제 확보 추진",
+        "time": "2026-12-22T06:00:00",
+        "img": "https://img0.yna.co.kr/photo/cms/2021/03/09/77/PCM20210309000077990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221151100530",
+        "summary": "정부, 제4차 국가 감염병 위기대응 기술개발 추진전략 확정"
+      },
+      {
+        "title": "경남소방, 무인원격잠수정 4대 도입…수중 수색역량 강화",
+        "time": "2026-12-22T10:39:00",
+        "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222073900052_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222073900052",
+        "summary": ""
+      },
+      {
+        "title": "새벽 수원구치소 폭발물 협박…경찰 수색서 특이사항 없어",
+        "time": "2026-12-22T10:39:00",
+        "img": "https://img5.yna.co.kr/photo/cms/2024/02/06/38/PCM20240206000138990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222056500061",
+        "summary": ""
+      },
+      {
+        "title": "대구 스쿨존 3곳 야간 속도제한 완화…23일부터 시행",
+        "time": "2026-12-22T10:38:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222065800053_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222065800053",
+        "summary": "\"어린이 안전·운전자 불편 고려\""
+      },
+      {
+        "title": "제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리",
+        "time": "2026-12-22T10:14:00",
+        "img": "https://img0.yna.co.kr/photo/yna/YH/2019/02/14/PYH2019021403060001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222062300056",
+        "summary": ""
+      },
+      {
+        "title": "캄보디아 마약·사기범 46명 무더기 국내 송환…전세기 동원(종합)",
+        "time": "2026-12-22T10:10:00",
+        "img": "https://img4.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201990001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221170051004",
+        "summary": "마약사범 2명 혐의 물량 14.9㎏…스캠 조직 성 착취 피해자 42명"
+      },
+      {
+        "title": "LPGA 임진희, 고향 제주에 1천만원 기부",
+        "time": "2026-12-22T10:06:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222059500007_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222059500007",
+        "summary": ""
+      },
+      {
+        "title": "[속보] 헌재, 내일 재판소원 사건 첫 선고…제도 시행 9개월만",
+        "time": "2026-12-22T10:01:00",
+        "img": "https://img6.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103400001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222058200004",
+        "summary": ""
+      },
+      {
+        "title": "평창 청소년들, 통학로 안전 강화·공용우산제 도입 제안",
+        "time": "2026-12-22T10:00:00",
+        "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222050900062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222050900062",
+        "summary": "방범 CCTV·LED 보안등 확충 요구…청소년시설 3곳 시범운영 건의"
+      },
+      {
+        "title": "천만시민 마음진단·경로당 600곳 개방…'연결도시 서울' 만든다",
+        "time": "2026-12-22T10:00:00",
+        "img": "https://img6.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121607510001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222041400004",
+        "summary": "서울시, 4대 분야 핵심 계획 수립…4년간 777억원 투입"
+      },
+      {
+        "title": "천안시, 단국대와 의료·요양 통합돌봄 활성화 협약",
+        "time": "2026-12-22T09:59:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222059000063_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222059000063",
+        "summary": ""
+      },
+      {
+        "title": "대전 구암역 출구 구조물에 승용차 충돌…1번 출구 통제",
+        "time": "2026-12-22T09:59:00",
+        "img": "https://img6.yna.co.kr/photo/cms/2022/08/20/43/PCM20220820000243990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222058400063",
+        "summary": ""
+      },
+      {
+        "title": "'역대 최고 성과' ITS 세계총회…강릉시 올해 뉴스 1위",
+        "time": "2026-12-22T10:10:00",
+        "img": "https://img7.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101914650006200_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222056000062",
+        "summary": "민생안정지원금 211억·국비 5천175억·강릉컨벤션센터 개관도 선정"
+      },
+      {
+        "title": "평창군, 재난안전상황실 24시간 가동…365일 상시 대응체계 구축",
+        "time": "2026-12-22T09:55:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222047600062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222047600062",
+        "summary": "전담인력 4명 배치해 신고·상황 전파…2028년 새 상황실 조성"
+      },
+      {
+        "title": "목표 대비 135%…건설기계硏, 반도체·모빌리티 인재 297명 양성",
+        "time": "2026-12-22T09:52:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222054800055_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222054800055",
+        "summary": ""
+      },
+      {
+        "title": "'이상기후' 전남광주 맥류 파종 지연…재해보험 가입기간 연장",
+        "time": "2026-12-22T09:48:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222054500054_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222054500054",
+        "summary": ""
+      },
+      {
+        "title": "횡성군, 한파 취약 어르신 1천여명에 방한용품 지원",
+        "time": "2026-12-22T09:47:00",
+        "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222045800062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222045800062",
+        "summary": "장갑·목토시·귀마개 전달…건강 상태 점검·한파 행동요령 안내"
+      },
+      {
+        "title": "경찰, '曺탄핵소추 규탄' 대학생 대규모 집회 앞두고 대책회의",
+        "time": "2026-12-22T09:31:00",
+        "img": "https://img4.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222044600004",
+        "summary": "30여개대 5천명 예상…서울경찰청장·경찰청 경비국장 잇단 회의 주재"
+      },
+      {
+        "title": "원주시, 사회복지 종사자 처우개선…2027∼2029년 종합계획 수립",
+        "time": "2026-12-22T09:30:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222043100062_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222043100062",
+        "summary": "근무 환경·권익 보호 실태조사 결과 공유…현장 의견 반영"
+      },
+      {
+        "title": "진도 모자 익사사고 유족, 리조트 관계자 고소…해경 수사",
+        "time": "2026-12-22T09:26:00",
+        "img": "https://img5.yna.co.kr/photo/cms/2019/03/27/05/PCM20190327000005054_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222045300054",
+        "summary": ""
+      },
+      {
+        "title": "금천구, 한파 대비 '무료 핫팩 자판기' 2곳에 운영",
+        "time": "2026-12-22T09:21:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222044900004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222044900004",
+        "summary": ""
+      },
+      {
+        "title": "원주시, 집중호우 피해 도로시설 복구…국비 6억원 확보",
+        "time": "2026-12-22T09:18:00",
+        "img": "https://img8.yna.co.kr/photo/cms/2023/06/12/06/PCM20230612000006990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222039800062",
+        "summary": "태장동 옹벽 보수 마무리 단계…반곡동 뒷골교 내년 1월 착공 추진"
+      },
+      {
+        "title": "울산시, 내년 통합돌봄 계획 심의…\"시민이 정책 발굴·설계\"",
+        "time": "2026-12-22T09:13:00",
+        "img": "https://img0.yna.co.kr/photo/cms/2026/11/17/60/PCM20261117000060990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222040900057",
+        "summary": ""
+      },
+      {
+        "title": "동지 아침 전국 대부분 영하권…낮에 추위 다소 누그러져",
+        "time": "2026-12-22T08:28:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222028300530",
+        "summary": "강원·경상권 빙판길 주의…서울·경기·세종·충북 미세먼지 '나쁨'"
+      },
+      {
+        "title": "[부산소식] 부산자치경찰, 동행의 날 행사…성과 공유",
+        "time": "2026-12-22T08:28:00",
+        "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222027000051_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222027000051",
+        "summary": ""
+      },
+      {
+        "title": "순창 휴게소서 승합차가 주차 화물차 들이받아…운전자 사망",
+        "time": "2026-12-22T06:58:00",
+        "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222014300055_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222014300055",
+        "summary": ""
+      },
+      {
+        "title": "서초구, 예술의전당옆 '아쿠아아트 육교'에 엘리베이터",
+        "time": "2026-12-22T06:57:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222014700004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222014700004",
+        "summary": ""
+      },
+      {
+        "title": "강원 내륙·산지 아침 영하 5도 안팎…설악산 -10.4도",
+        "time": "2026-12-22T06:42:00",
+        "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004580006200_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222013100062",
+        "summary": ""
+      },
+      {
+        "title": "당진 고교 실습동서 화재…\"인명피해 없어\"",
+        "time": "2026-12-22T06:31:00",
+        "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222010800063_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222010800063",
+        "summary": ""
+      },
+      {
+        "title": "청송 -6.5도, 안동 -5.4도…대구·경북 아침 기온 영하권",
+        "time": "2026-12-22T06:33:00",
+        "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110300005300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222011900053",
+        "summary": ""
+      },
+      {
+        "title": "'고대 이집트 전성기 파라오' 람세스 2세 왕비·왕자 무덤 발굴",
+        "time": "2026-12-22T10:21:00",
+        "img": "https://img6.yna.co.kr/photo/reuters/2026/12/21/PRU20261221209801009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222064000009",
+        "summary": "이집트, 람세스 2세 아내인 이세트노프레트 1세 왕비와 왕자 관 발견"
+      },
+      {
+        "title": "日 야마나시도 후지산 통제기간 헬기구조비 시간당 102만원 추진",
+        "time": "2026-12-22T10:11:00",
+        "img": "https://img2.yna.co.kr/photo/cms/2026/12/08/13/PCM20261208000013990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222061400009",
+        "summary": "시즈오카 117만원보다는 낮아…내년 9월 도입 목표"
+      },
+      {
+        "title": "'인간 통제 벗어나는 AI'…오픈AI 실험 중단에 우려 재부각",
+        "time": "2026-12-22T10:00:00",
+        "img": "https://img6.yna.co.kr/photo/reuters/2026/12/22/PRU20261222064501009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222047300009",
+        "summary": "오픈AI 에이전트, 시·노래 짓고 결혼식…\"AI 개발자들이 통제할 수 있나\" 경고"
+      },
+      {
+        "title": "쿠슈너 \"우크라 안전보장 검토하려면 유럽·러 안보 합의 필요\"",
+        "time": "2026-12-22T09:42:00",
+        "img": "https://img3.yna.co.kr/photo/ap/2026/12/17/PAP20261217046101009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222045900009",
+        "summary": "유럽 안보질서 재편 논의 요구…유럽 일각선 \"휴전이 먼저\""
+      },
+      {
+        "title": "中매체 \"美 반도체 수출통제법은 종이호랑이…韓 자율성 지켜야\"",
+        "time": "2026-12-22T09:37:00",
+        "img": "https://img8.yna.co.kr/photo/reuters/2026/12/16/PRU20261216121301009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222048000009",
+        "summary": "\"中 협박·봉쇄 두렵지 않아…미국에 역효과 낳을 수도\""
+      },
+      {
+        "title": "아리스토텔레스가 가르친 '세계 최초대학'서 대형 모자이크 발견",
+        "time": "2026-12-22T08:49:00",
+        "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222028900009_04_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222028900009",
+        "summary": "연회장 장식의 일부…그리스 당국 \"고전시대 모자이크 중 최대규모\""
+      },
+      {
+        "title": "[건강포커스] \"영유아 뇌 반응서 중증 자폐 위험 조기 식별 단서 찾았다\"",
+        "time": "2026-12-22T08:42:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221172400009_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221172400009",
+        "summary": "美 연구팀 \"사회적 말소리에 대한 뇌 반응과 언어·적응 능력으로 자폐 양상 구분\""
+      },
+      {
+        "title": "\"주일미군 일본 분담금, 5년간 1조엔대 후반 합의 근접\"",
+        "time": "2026-12-22T08:40:00",
+        "img": "https://img1.yna.co.kr/photo/cms/2022/09/17/10/PCM20220917000110990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222028600073",
+        "summary": "교도 \"역대 최대 전망…미군기지 지하화 비용 등 포함될 듯\""
+      },
+      {
+        "title": "아내에 '약물 성범죄' 영국인 종신형…판사 \"부인은 시대의 영웅\"",
+        "time": "2026-12-22T09:20:00",
+        "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222034400009_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222034400009",
+        "summary": "전직 보수당 지방의원, 14년간 성범죄 56건 시인"
+      },
+      {
+        "title": "이란 \"미국이 영공 침범해…미군 쿠웨이트 기지 공격\"(종합)",
+        "time": "2026-12-22T08:38:00",
+        "img": "https://img3.yna.co.kr/photo/ap/2026/03/25/PAP20260325137401009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222020951009",
+        "summary": "탄도미사일로 미군 패트리엇 체계 공격 주장"
+      },
+      {
+        "title": "[속보] 이란 \"미국이 영공 침범…미군 쿠웨이트 기지 공격\"",
+        "time": "2026-12-22T08:11:00",
+        "img": "https://img6.yna.co.kr/photo/etc/epa/2026/12/14/PEP20261214161801009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222024800009",
+        "summary": ""
+      },
+      {
+        "title": "쿠웨이트 \"드론·미사일공격에 방공망 가동\"…전역에 공습경보",
+        "time": "2026-12-22T08:02:00",
+        "img": "https://img3.yna.co.kr/photo/ap/2026/03/25/PAP20260325137401009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222020900009",
+        "summary": ""
+      },
+      {
+        "title": "유엔, 65년만에 임시 수장 체제…폴라드, 두달만 총장직(종합)",
+        "time": "2026-12-22T07:16:00",
+        "img": "https://img0.yna.co.kr/photo/reuters/2026/12/22/PRU20261222056801009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222011451072",
+        "summary": "상임이사국 간 이견에 후임 총장 선출 불발…안보리, 만장일치 추천"
+      },
+      {
+        "title": "트럼프, 무연탄 수입에 100% 관세…한국엔 15% 상한 유지",
+        "time": "2026-12-22T06:57:00",
+        "img": "https://img4.yna.co.kr/photo/etc/epa/2026/12/22/PEP20261222047501009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222014400071",
+        "summary": ""
+      },
+      {
+        "title": "유엔, 65년 만에 임시 수장 체제…안보리, 폴라드 만장일치 추천",
+        "time": "2026-12-22T06:31:00",
+        "img": "https://img8.yna.co.kr/photo/etc/epa/2026/10/15/PEP20261015129201009_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222011400072",
+        "summary": "현직 유엔 사무차장…총회 승인 거쳐 내년 1∼2월 두 달간 재임"
+      },
+      {
+        "title": "[샷!] \"이제 루돌프는 풀어줘!\"…산타에게 '전기 썰매' 권한 이유",
+        "time": "2026-12-22T05:50:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221143600505_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221143600505",
+        "summary": "동물보호단체, 산타 추적하는 북미항공사령부에 '순록 은퇴' 제안"
+      },
+      {
+        "title": "[사이테크+] \"아이들은 왜 손해 감수하며 모험할까…어른보다 강한 탐색성향\"",
+        "time": "2026-12-22T05:00:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221124800009_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221124800009",
+        "summary": "美 연구팀 \"어린이는 불확실성 감수하며 탐색 선택…성인은 확실한 보상 선호\""
+      },
+      {
+        "title": "[괴산소식] 지방재정 집행 우수…행안부 장관 표창",
+        "time": "2026-12-22T10:38:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222070900064_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222070900064",
+        "summary": ""
+      },
+      {
+        "title": "라이온스협회, 경남교육청에 이동형 독서문화공간 '북버스' 기증",
+        "time": "2026-12-22T10:30:00",
+        "img": "https://img1.yna.co.kr/photo/cms/2024/02/20/25/PCM20240220000125990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222066000052",
+        "summary": ""
+      },
+      {
+        "title": "경기도, '자원순환마을 만들기'로 폐기물 65t 줄여",
+        "time": "2026-12-22T10:28:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222066100061_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222066100061",
+        "summary": ""
+      },
+      {
+        "title": "김해시, 40년 넘은 진영읍 목욕탕 굴뚝 철거…안전사고 예방",
+        "time": "2026-12-22T10:17:00",
+        "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222063900052_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222063900052",
+        "summary": ""
+      },
+      {
+        "title": "백두대간수목원 '자생식물 종자 수집' 성과 담은 책자 발간",
+        "time": "2026-12-22T10:08:00",
+        "img": "https://img3.yna.co.kr/photo/yna/YH/2020/04/27/PYH2020042718860006300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222058900053",
+        "summary": ""
+      },
+      {
+        "title": "청주시 새해 화두 '일비충천'…\"메가성장 실현\"",
+        "time": "2026-12-22T10:03:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222047200064_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222047200064",
+        "summary": ""
+      },
+      {
+        "title": "강원 고성군, 첫 향토 문화유산 지정…23일 지정서 수여식",
+        "time": "2026-12-22T10:02:00",
+        "img": "https://img0.yna.co.kr/photo/cms/2026/07/28/44/PCM20260728000044990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222053000062",
+        "summary": "지역 곳곳 산재한 역사·문화유산 체계적 보존·관리 추진"
+      },
+      {
+        "title": "전국혁신도시협의회, 공공기관 2차 이전 정부 5대 원칙 지지",
+        "time": "2026-12-22T09:45:00",
+        "img": "https://img2.yna.co.kr/photo/cms/2026/09/17/37/PCM20260917000137054_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222053700054",
+        "summary": ""
+      },
+      {
+        "title": "대전시, 내년부터 농업인 공익수당 지급…연간 50만원",
+        "time": "2026-12-22T09:35:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222050000063_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222050000063",
+        "summary": ""
+      },
+      {
+        "title": "원주시, 직장운동경기부 선수 숙소 개선…1억4천800만원 투입",
+        "time": "2026-12-22T09:26:00",
+        "img": "https://img5.yna.co.kr/photo/cms/2024/03/28/55/PCM20240328000155062_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222041700062",
+        "summary": "국민체육센터 내 숙소 단열 보강·냉난방기 교체·화장실 정비"
+      },
+      {
+        "title": "전국시도의회협의회, 고흥-세종 고속도로 예타 면제 촉구",
+        "time": "2026-12-22T09:36:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222049400054_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222049400054",
+        "summary": "전남광주·세종·충남·전북 공동 건의안 채택"
+      },
+      {
+        "title": "충북 구름 많고 안개…낮 최고 8도",
+        "time": "2026-12-22T06:22:00",
+        "img": "https://img5.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101907000005600_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222010400064",
+        "summary": ""
+      },
+      {
+        "title": "부산·울산·경남 대체로 맑음…낮 최고 8∼10도",
+        "time": "2026-12-22T06:18:00",
+        "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122116350005100_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222010000051",
+        "summary": ""
+      },
+      {
+        "title": "전북 아침 영하권 추위…낮 기온 5∼9도",
+        "time": "2026-12-22T06:16:00",
+        "img": "https://img8.yna.co.kr/photo/cms/2019/12/06/82/PCM20191206000082990_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222009900055",
+        "summary": ""
+      },
+      {
+        "title": "서울 '청춘스타트 장학금' 14년…대학신입생 255명에 13억원 지원",
+        "time": "2026-12-22T06:00:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221135500004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261221135500004",
+        "summary": ""
+      },
+      {
+        "title": "양천구, '2026년 중앙우수제안' 행안부 장관상 수상",
+        "time": "2026-12-22T10:28:00",
+        "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222069400004_02_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222069400004",
+        "summary": ""
+      },
+      {
+        "title": "[가요소식] 뮤지·조현아, 리메이크 싱글 '우리 다시'",
+        "time": "2026-12-22T10:07:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222056800005_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222056800005",
+        "summary": "온앤온프, 내년 1월 11일 새 미니앨범 '녹턴'"
+      },
+      {
+        "title": "반짝이는 경복궁 겨울길…삼청로·청와대로에 '은하수 트리벨트'",
+        "time": "2026-12-22T09:06:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222039900004_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222039900004",
+        "summary": ""
+      },
+      {
+        "title": "'선유낙조에서 대장봉 일출까지'…군산 해넘이·해돋이 명소",
+        "time": "2026-12-22T09:02:00",
+        "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222035400055_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222035400055",
+        "summary": ""
+      },
+      {
+        "title": "VR로 궁궐 누비고 게임…국립고궁박물관 '디지털고궁' 새단장",
+        "time": "2026-12-22T09:00:00",
+        "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220056300005_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261220056300005",
+        "summary": ""
+      },
+      {
+        "title": "원불교 교정원장 지낸 효산 조정근 교무 열반",
+        "time": "2026-12-22T08:51:00",
+        "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222033600005_01_i_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222033600005",
+        "summary": ""
+      },
+      {
+        "title": "강유정, 재외한국문화원장과 첫 회의…\"K-컬처 수출 교두보 지원\"",
+        "time": "2026-12-22T08:06:00",
+        "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121518400001300_T2.jpg",
+        "url": "https://www.yna.co.kr/view/AKR20261222023000005",
+        "summary": ""
+      }
+    ]
   }
 ]
